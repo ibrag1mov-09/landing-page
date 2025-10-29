@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="./style.css">
+
+<body>
+    <header>
+        <div class="contenier">
+            <div class="header-inner">
+                <a class="nav-logo" href="#"><img class="logo" src="./imgs/Logo (7).png" alt=""></a>
+                <nav class="nav">
+                    <ul class="nav-ul">
+                        <li class="nav-list"><a class="nav-link" href="#">home</a></li>
+                        <li class="nav-list"><a class="nav-link" href="#">Service</a></li>
+                        <li class="nav-list"><a class="nav-link" href="#">Feature</a></li>
+                        <li class="nav-list"><a class="nav-link" href="#">Product</a></li>
+                        <li class="nav-list"><a class="nav-link" href="#">Testimonial</a></li>
+                        <li class="nav-list"><a class="nav-link" href="#">FAQ</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-btn">
+                    <button class="nav-login">Login</button>
+                    <button class="nav-sign-up">Sign up</button>
+                </div>
+                <button class="nav-hamburger">
+                    <!-- Menu icon -->
+                    <div class="menu-container">
+                        <div class="menu-icon" id="menuBtn">
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                        </div>
+
+                        <!-- Hidden menu -->
+                        <ul class="menu-list" id="menuList">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#service">Service</a></li>
+                            <li><a href="#feature">Feature</a></li>
+                            <li><a href="#product">Product</a></li>
+                            <li><a href="#testimonial">Testimonial</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <script>
+                        const menuBtn = document.getElementById('menuBtn');
+                        const menuList = document.getElementById('menuList');
+
+                        menuBtn.onclick = () => {
+                            menuList.classList.toggle('show');
+                        };
+                    </script>
+                </button>
+
+            </div>
+        </div>
+    </header>
+    <!-- hero -->
+    <div class="hero">
+        <div class="contenier">
+            <div class="hero-inner">
+                <div class="left-card">
+                    <h1 class="card-text">Lessons and insights <br> <span class="left-text">from 8 years</span> </h1>
+                    <p class="card-text-2">Where to grow your business as a photographer: site or social media?</p>
+                    <button class="btn-2">Register</button>
+                </div>
+                <img class="img" src="./imgs/Illustration.png" alt="computer">
+            </div>
+        </div>
+    </div>
+    <!-- inner -->
+    <div>
+        <div>
+            <div class="contenier">
+                <div class="inner">
+                    <h4 class="inner-text-tittle">Our Clients</h4>
+                    <p class="inner-text">We have been working with some fortune 500+ clients</p>
+                </div>
+                <div>
+                    <ul class="inner-ul">
+                        <li class="inner-list"><a class="inner-link" href="#"><img src="./imgs/Vector (1).png"
+                                    alt=""></a>
+                        </li>
+                        <li class="inner-list"><a class="inner-link" href="#"><img src="./imgs/Logo (1).png" alt=""></a>
+                        </li>
+                        <li class="inner-list"><a class="inner-link" href="#"><img src="./imgs/Logo (2).png" alt=""></a>
+                        </li>
+                        <li class="inner-list"><a class="inner-link" href="#"><img src="./imgs/Logo (3).png" alt=""></a>
+                        </li>
+                        <li class="inner-list"><a class="inner-link" href="#"><img src="./imgs/Logo (4).png" alt=""></a>
+                        </li>
+                        <li class="inner-list"><a class="inner-link" href="#"><img src="./imgs/Logo (5).png" alt=""></a>
+                        </li>
+                        <li class="inner-list"><a class="inner-link" href="#"><img src="./imgs/Logo (6).png" alt=""></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- manage -->
+    <div>
+        <div class="contenier">
+            <div class="manage">
+                <h2 class="manage-tittle">Manage your entire community <br> in a single system</h2>
+                <p class="manage-text">Who is Nextcent suitable for?</p>
+                <div>
+                    <div class="bottom">
+                        <div>
+                            <div class="Membership">
+                                <img class="Membership-img" src="./imgs/Icon.png" alt="icon">
+                                <h1 class="Membership-tittle">Membership Organisations</h1>
+                                <p class="Membership-text">Our membership management software provides full automation
+                                    of
+                                    membership renewals and
+                                    payments</p>
+                            </div>
+                        </div>
+                        <div class="Membership">
+                            <img class="Membership-img" src="./imgs/Vector (3).png" alt="icon">
+                            <h1 class="Membership-tittle">National Associations</h1>
+                            <p class="Membership-text">Our membership management software provides full automation of
+                                membership renewals and payments</p>
+                        </div>
+                        <div class="Membership">
+                            <img class="Membership-img" src="./imgs/Icon (4).png" alt="icon">
+                            <h1 class="Membership-tittle">Clubs And Groups</h1>
+                            <p class="Membership-text">Our membership management software provides full automation of
+                                membership renewals and payments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- pxilgrade -->
+    <div>
+        <div class="contenier">
+            <div class="pxilgrade">
+                <div class="pxilgrade-img">
+                    <img src="./imgs/rafiki.png" alt="internetti togirla uka">
+                </div>
+                <div class="right-pxilgrade">
+                    <h1 class="pxilgrade-tittle">The unseen of spending three <br> years at Pixelgrade</h1>
+                    <p class="pxilgrade-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet
+                        justo ipsum. Sed accumsan
+                        quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
+                        tristique iaculis. Nullam pulvinar sit amet risus pretium auctor. Etiam quis massa pulvinar,
+                        aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.</p>
+                    <button class="pxilgrade-btn">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- itself -->
+    <div>
+        <div class="contenier">
+            <div class="itself">
+                <div class="left-info">
+                    <h1 class="itself-tittle">Helping a local <br> <span class="itself-tittle-2">business reinvent
+                            itself</span></h1>
+                    <p class="itself-text">We reached here with our hard work and dedication</p>
+                </div>
+                <div class="right-info">
+                    <div class="info">
+
+                        <img class="info-img" src="./imgs/Vector (2).png" alt="">
+
+                        <div>
+                            <h1 class="info-number">2,245,341</h1>
+                            <p class="info-text">Members</p>
+                        </div>
+                    </div>
+                    <div class="info">
+
+                        <img class="info-img" src="./imgs/Icon (3).png" alt="">
+
+                        <div>
+                            <h1 class="info-number">46,328</h1>
+                            <p class="info-text">Clubs</p>
+                        </div>
+                    </div>
+                    <div class="info">
+                        <img class="info-img" src="./imgs/Icon (5).png" alt="">
+                        <div>
+                            <h1 class="info-number">828,867</h1>
+                            <p class="info-text">Event Bookings</p>
+
+                        </div>
+                    </div>
+
+                    <div class="info">
+
+                        <img class="info-img" src="./imgs/Icon (6).png" alt="">
+
+                        <div>
+                            <h1 class="info-number">1,926,436</h1>
+                            <p class="info-text">Payments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <div>
+        <div class="contenier">
+            <div class="footer">
+                <img class="footer-img" src="./imgs/pana.png" alt="">
+                <div>
+                    <h2 class="footer-tittle">How to design your site footer like we did</h2>
+                    <p class="footer-text">Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec
+                        tincidunt molestie,
+                        massa nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices
+                        mollis. In hac habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi facilisis
+                        finibus. In euismod augue vitae nisi ultricies, non aliquet urna tincidunt. Integer in nisi eget
+                        nulla commodo faucibus efficitur quis massa. Praesent felis est, finibus et nisi ac, hendrerit
+                        venenatis libero. Donec consectetur faucibus ipsum id gravida.</p>
+                    <button class="footer-btn">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- tim-smith -->
+    <div>
+        <div class="contenier">
+            <div class="tim">
+                <img class="tim-img" src="./imgs/image 9 (1).png" alt="rasm yo karochi">
+                <div class="right">
+                    <p class="tim-text">Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui,
+                        vel
+                        rutrum risus
+                        tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in,
+                        gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie,
+                        nec molestie mi blandit. Suspendisse cursus tellus sed augue ultrices, quis tristique nulla
+                        sodales. Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti. Quisque
+                        malesuada enim sapien, vitae placerat ante feugiat eget. Quisque vulputate odio neque, eget
+                        efficitur libero condimentum id. Curabitur id nibh id sem dignissim finibus ac sit amet magna.
+                    </p>
+                    <p class="tim-smith">Tim Smith</p>
+                    <p class="british">British Dragon Boat Racing Association</p>
+                    <div class="tim-bottom">
+                        <ul class="tim-ul">
+                            <li class="tim-list"><a class="tim-link" href="#"><img src="./imgs/Vector (1).png"
+                                        alt=""></a>
+                            </li>
+                            <li class="tim-list"><a class="tim-link" href="#"><img src="./imgs/Logo (1).png" alt=""></a>
+                            </li>
+                            <li class="tim-list"><a class="tim-link" href="#"><img src="./imgs/Logo (2).png" alt=""></a>
+                            </li>
+                            <li class="tim-list"><a class="tim-link" href="#"><img src="./imgs/Logo (3).png" alt=""></a>
+                            </li>
+                            <li class="tim-list"><a class="tim-link" href="#"><img src="./imgs/Logo (4).png" alt=""></a>
+                            </li>
+                            <li class="tim-list"><a class="tim-link" href="#"><img src="./imgs/Logo (5).png" alt=""></a>
+                            </li>
+                        </ul>
+                        <button class="customers">Meet all customers <img style="margin-left: 8px;"
+                                src="./imgs/Right.png" alt=""></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- new-marketing -->
+    <div>
+        <div class="contenier">
+            <div class="new-marketing">
+                <h1 class="new-marketing-tittle">Caring is the new marketing</h1>
+                <p class="new-marketing-text">The Nexcent blog is the best place to read about the latest membership
+                    insights, trends and more. See who's joining the community, read about how
+                    our community are increasing their membership income and lot's more.​</p>
+                <div class="readmore">
+                    <div class="new-marketing-2">
+                        <img class="new-marketing-img" src="./imgs/image 18.png" alt="">
+                        <div class="oneren">
+                            <p class="oneren-text">Creating Streamlined Safeguarding Processes with OneRen</p>
+                            <a class="oneren-link" href="#">Readmore <img src="./imgs/Right.png" alt=""></a>
+
+                        </div>
+                    </div>
+                    <div class="new-marketing-2">
+                        <img class="new-marketing-img" src="./imgs/image 19.png" alt="">
+                        <div class="oneren">
+                            <p class="oneren-text">What are your safeguarding responsibilities and how can you manage them?</p>
+                            <a class="oneren-link" href="#">Readmore <img src="./imgs/Right.png" alt=""></a>
+
+                        </div>
+                    </div>
+                    <div class="new-marketing-2">
+                        <img class="new-marketing-img" src="./imgs/image 20.png" alt="">
+                        <div class="oneren">
+                            <p class="oneren-text">Revamping the Membership Model with Triathlon Australia</p>
+                            <a class="oneren-link" href="#">Readmore <img src="./imgs/Right.png" alt=""></a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- suscipit -->
+    <div>
+        <div class="contenier">
+            <div class="suscipit">
+                <h2 class="suscipit-tiitle">Pellentesque suscipite <br> fringilla libero eu.</h2>
+                <div style="display: flex; justify-content: center;">
+                    <button class="suscipit-btn">Get a Demo</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- finish -->
+
+    <footer class="nexcent">
+        <div class="contenier">
+
+            <div class="footer-inner">
+
+                <div class="nexcent-left">
+                    <div class="logo">
+                        <img src="./imgs/Logo.png" alt="logo">
+                    </div>
+                    <p>Copyright © 2024 Nexcent ltd.<br>All rights reserved</p>
+                    <ul>
+                        <li><a href="#"><img src="./imgs/Social Icons.png" alt=""></a></li>
+                        <li><a href="#"><img src="./imgs/Social Icons.png" alt=""></a></li>
+                        <li><a href="#"><img src="./imgs/Social Icons.png" alt=""></a></li>
+                        <li><a href="#"><img src="./imgs/Social Icons.png" alt=""></a></li>
+                    </ul>
+
+                </div>
+
+                <div class="nexcent-right">
+                    <div class="nexcent-column">
+                        <h3>Company</h3>
+                        <ul>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Contact us</a></li>
+                            <li><a href="#">Pricing</a></li>
+                            <li><a href="#">Testimonials</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="nexcent-column">
+                        <h3>Support</h3>
+                        <ul>
+                            <li><a href="#">Help center</a></li>
+                            <li><a href="#">Terms of service</a></li>
+                            <li><a href="#">Legal</a></li>
+                            <li><a href="#">Privacy policy</a></li>
+                            <li><a href="#">Status</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="email">
+                    <h2>Stay up to date</h2>
+                    <form class="footer-form" action="">
+                        <input type="email" placeholder="Your email address" name="yuor email adress" id="">
+                        <img src="./imgs/Vector.png" alt="">
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
